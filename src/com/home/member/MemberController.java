@@ -2,7 +2,7 @@ package com.home.member;
 
 import java.util.Scanner;
 
-public class MemberController {
+public class MemberController implements MemberConfig {
 
 	public void excute() {
 		
@@ -21,19 +21,19 @@ public class MemberController {
 			int selectedMenuNum = scanner.nextInt();
 			
 			switch (selectedMenuNum) {
-			case 1:
+			case SIGN_UP:
 				break;
 				
-			case 2:
+			case SIGN_IN:
 				break;
 				
-			case 3:
+			case MODIFY:
 				break;
 				
-			case 4:
+			case DELETE:
 				break;
 				
-			case 99:
+			case SYSTEM_OUT:
 				break;
 				
 				
