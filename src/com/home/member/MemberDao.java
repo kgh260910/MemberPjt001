@@ -36,4 +36,26 @@ public class MemberDao {
 	
 	}
 
+	public MemberDto deleteMemberByMemIdAndMemPw(MemberDto memberDto) {
+		
+		MemberDto dto = db.get(memberDto.getMemId());
+		
+		if (dto != null && dto.getMemPw().equals(memberDto.getMemPw())) {
+			MemberDto deletedmemberDto = db.remove(memberDto.getMemId());
+			
+			if (deletedmemberDto != null) {
+				return deletedmemberDto;
+			
+			} else {
+				return null;
+			
+			}
+		
+		} else {
+			return null;
+		
+		}
+	
+	}
+
 }
