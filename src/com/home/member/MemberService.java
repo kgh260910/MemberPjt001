@@ -33,6 +33,13 @@ public class MemberService {
 		MemberDto searchedMemberDto = 
 				memberDao.searchMemberByMemIdAndMemPw(memberDto);
 		
+		if (searchedMemberDto != null) {
+			System.out.println("로그인 성공!!");
+			
+		} else {
+			System.out.println("로그인 실패!!");
+		}
+		
 	}
 
 }

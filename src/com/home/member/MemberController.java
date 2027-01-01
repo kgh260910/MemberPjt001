@@ -59,6 +59,11 @@ public class MemberController implements MemberConfig {
 				break;
 				
 			case DELETE:
+				/*
+				 * ID , PW 인증 후 삭제
+				 */
+				
+				
 				break;
 				
 			case SYSTEM_OUT:
