@@ -28,4 +28,11 @@ public class MemberService {
 		
 	}
 
+	public void signIn(MemberDto memberDto) {
+		
+		MemberDto searchedMemberDto = 
+				memberDao.searchMemberByMemIdAndMemPw(memberDto);
+		
+	}
+
 }
