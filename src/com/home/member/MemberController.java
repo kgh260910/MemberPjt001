@@ -22,6 +22,23 @@ public class MemberController implements MemberConfig {
 			
 			switch (selectedMenuNum) {
 			case SIGN_UP:
+				
+				System.out.println("Input new Member ID!!");
+				memId = scanner.next();
+				
+				System.out.println("Input new Member PW!!");
+				memPw = scanner.next();
+				
+				System.out.println("Input new Member MAIL!!");
+				memMail = scanner.next();
+				
+				System.out.println("Input new Member PHONE!!");
+				memPhone = scanner.next();
+				
+				memberDto = new MemberDto(memId, memPw, memMail, memPhone);
+				
+				memberService.signUp(memberDto);
+				
 				break;
 				
 			case SIGN_IN:

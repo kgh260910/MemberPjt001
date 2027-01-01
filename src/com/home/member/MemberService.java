@@ -4,4 +4,28 @@ public class MemberService {
 	
 	MemberDao memberDao = new MemberDao();
 
+	public void signUp(MemberDto memberDto) {
+		
+		// 아이디 중복 체크
+		boolean isMember = memberDao.isMember(memberDto.getMemId());
+		
+		// 회원가입
+		if (!isMember) {
+			int result = memberDao.insertNewMember(memberDto);
+			
+			if (result == 0) {
+				System.out.println("회원가입 실패입니다.");
+			
+			} else {
+				System.out.println("회원가입 성공입니다.");
+				
+			}
+			
+		} else {
+			System.out.println("이미 존재하는 ID입니다.");
+			
+		}
+		
+	}
+
 }
