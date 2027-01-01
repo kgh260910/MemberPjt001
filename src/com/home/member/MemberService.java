@@ -42,4 +42,11 @@ public class MemberService {
 		
 	}
 
+	public void delete(MemberDto memberDto) {
+		
+		MemberDto deletedMemberDto = 
+				memberDao.deleteMemberByMemIdAndMemPw(memberDto);
+		
+	}
+
 }
