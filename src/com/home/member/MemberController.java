@@ -105,12 +105,16 @@ public class MemberController implements MemberConfig {
 				break;
 				
 			case SYSTEM_OUT:
+				systemFlag = false;
+				System.out.println("Good Bye!!");
 				break;
 				
 				
 			}
 			
 		}
+		
+		scanner.close();
 		
 	}
 
