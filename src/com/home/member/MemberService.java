@@ -57,4 +57,12 @@ public class MemberService {
 		
 	}
 
+	public boolean doAuthenticationByMemIdandMemPw(MemberDto memberDto) {
+		
+		MemberDto dto = memberDao.searchMemberByMemIdAndMemPw(memberDto);
+		// MemberDto를 반환하는데 => MemberDto or Null 을 반환한다.
+		
+		return dto != null ? true : false;
+	}
+
 }
