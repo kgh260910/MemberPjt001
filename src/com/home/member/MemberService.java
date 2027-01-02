@@ -65,4 +65,17 @@ public class MemberService {
 		return dto != null ? true : false;
 	}
 
+	public void modify(MemberDto memberDto) {
+		
+		MemberDto updatedMemberDto = 
+				memberDao.updateMemberByMemId(memberDto);
+		
+		if (updatedMemberDto != null) {
+			System.out.println("Modify Success!!");
+		
+		} else {
+			System.out.println("Modify Fail!!");
+		}
+	}
+
 }
