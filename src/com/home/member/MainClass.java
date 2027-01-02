@@ -4,8 +4,9 @@ public class MainClass {
 
 	public static void main(String[] args) {
 		
-		new MemberController().excute();
-
+		MemberContrainer.getInstanc()
+						.getMemberController()
+						.excute();
 	}
 
 }
